@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<parameter name="URL" value="https://demowebshop.tricentis.com/"></parameter>
+<parameter name="Search" value="computers"></parameter>
+  <test thread-count="5" name="Test">
+  <classes>
+  <class name="Testng_Features.Parameters_Annotation"></class>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

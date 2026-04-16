@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<parameter name="num1" value="6"></parameter>
+<parameter name="num2" value="5"></parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Testng_Features.Parameters_Annotation"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
